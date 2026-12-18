@@ -7,12 +7,12 @@ description: Development guidelines and conventions for the @grafctory/tape pack
 
 ## LogTape Documentation
 
-- [LogTape Official Documentation](https://logtape.org/)
+- [@logtape/logtape](https://logtape.org/) - logging framework this package wraps
+  ([GitHub](https://github.com/dahlia/logtape/tree/HEAD/packages/logtape))
 - [Getting Started](https://logtape.org/intro)
 - [Hierarchical Category System](https://logtape.org/manual/categories)
 - [Configuration](https://logtape.org/manual/config)
 - [Text Formatters](https://logtape.org/manual/formatters)
-- [GitHub Repository](https://github.com/dahlia/logtape)
 
 # NPM Scripts
 
